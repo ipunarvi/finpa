@@ -1,0 +1,3 @@
+# Keep classes used by ML Kit GenAI Structured Output for deserialization in release builds.
+-keep class com.example.finpa.data.ai.CreditCardEmailAiAnalysis { *; }
+-keep class com.example.finpa.data.ai.MerchantCategoryAiSuggestion { *; }

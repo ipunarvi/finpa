@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back Card: Warm Coral Terracotta (tilted -11.5 deg, safely inside 66dp circle) -->
+    <group
+        android:pivotX="58"
+        android:pivotY="48"
+        android:rotation="-11.5">
+        <path android:pathData="M40,35 L76,35 A4,4 0 0 1 80,39 L80,57 A4,4 0 0 1 76,61 L40,61 A4,4 0 0 1 36,57 L36,39 A4,4 0 0 1 40,35 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="36"
+                    android:startY="35"
+                    android:endX="80"
+                    android:endY="61"
+                    android:type="linear">
+                    <item android:color="#FFF08454" android:offset="0.0" />
+                    <item android:color="#FFD95E2E" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Soft shadow cast by Middle Card onto Back Card -->
+    <group
+        android:pivotX="55"
+        android:pivotY="53.5"
+        android:rotation="-5.5">
+        <path
+            android:fillColor="#2603241E"
+            android:pathData="M36,38.8 L74,38.8 A4,4 0 0 1 78,42.8 L78,61.8 A4,4 0 0 1 74,65.8 L36,65.8 A4,4 0 0 1 32,61.8 L32,42.8 A4,4 0 0 1 36,38.8 Z" />
+    </group>
+
+    <!-- Middle Card: Soft Mint (tilted -5.5 deg) -->
+    <group
+        android:pivotX="55"
+        android:pivotY="53.5"
+        android:rotation="-5.5">
+        <path android:pathData="M36,40 L74,40 A4,4 0 0 1 78,44 L78,63 A4,4 0 0 1 74,67 L36,67 A4,4 0 0 1 32,63 L32,44 A4,4 0 0 1 36,40 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="32"
+                    android:startY="40"
+                    android:endX="78"
+                    android:endY="67"
+                    android:type="linear">
+                    <item android:color="#FF7EE5CE" android:offset="0.0" />
+                    <item android:color="#FF4EC0A6" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Soft depth shadow beneath Front Card -->
+    <path
+        android:fillColor="#2E03241E"
+        android:pathData="M32,43.8 L71,43.8 A4,4 0 0 1 75,47.8 L75,69.8 A4,4 0 0 1 71,73.8 L32,73.8 A4,4 0 0 1 28,69.8 L28,47.8 A4,4 0 0 1 32,43.8 Z" />
+
+    <!-- Front Card: Crisp Frosted Mint-White -->
+    <path android:pathData="M32,45 L71,45 A4,4 0 0 1 75,49 L75,69 A4,4 0 0 1 71,73 L32,73 A4,4 0 0 1 28,69 L28,49 A4,4 0 0 1 32,45 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="45"
+                android:endX="75"
+                android:endY="73"
+                android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FFE4F6F1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold EMV Chip on Front Card -->
+    <path
+        android:pathData="M33.9,55.0 L39.6,55.0 A1.4,1.4 0 0 1 41.0,56.4 L41.0,60.2 A1.4,1.4 0 0 1 39.6,61.6 L33.9,61.6 A1.4,1.4 0 0 1 32.5,60.2 L32.5,56.4 A1.4,1.4 0 0 1 33.9,55.0 Z"
+        android:strokeWidth="0.55"
+        android:strokeColor="#FFC39026">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32.5"
+                android:startY="55.0"
+                android:endX="41.0"
+                android:endY="61.6"
+                android:type="linear">
+                <item android:color="#FFF7D884" android:offset="0.0" />
+                <item android:color="#FFE2AE42" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Minimal Card Details (two clean subtle lines) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43.8,56.8 L51.4,56.8"
+        android:strokeWidth="1.25"
+        android:strokeColor="#FFB3D9CE"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43.8,59.7 L49.0,59.7"
+        android:strokeWidth="1.25"
+        android:strokeColor="#FFCAE6DF"
+        android:strokeLineCap="round" />
+
+    <!-- Bold Indian Rupee Symbol (₹) in Deep Emerald -->
+    <path
+        android:fillColor="#FF07493D"
+        android:pathData="M55.6,50.5 L69.2,50.5 L68.5,52.6 L64.1,52.6 C64.9,53.2 65.4,53.9 65.6,54.6 L69.2,54.6 L68.5,56.7 L65.7,56.7 C65.3,59.5 63.2,61.3 59.6,61.6 L66.6,68.2 L63.3,68.2 L55.8,61.0 L55.8,59.3 L58.6,59.3 C61.4,59.3 62.9,58.3 63.2,56.7 L55.6,56.7 L56.3,54.6 L63.0,54.6 C62.5,53.3 61.1,52.6 58.9,52.6 L55.6,52.6 Z" />
+</vector>
